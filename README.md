@@ -40,5 +40,3 @@ If you prefer to compile the mod yourself (or adjust the animation feel in `Smoo
    ```
    *(Replace `"C:\Path\To\Aurora"` with the path to your Aurora 3.3.1 installation folder.)*
 4. The build automatically copies `SmoothZoom.dll` into `<Aurora>\Patches\SmoothZoom\`.
-
-*(Note: Debug symbols are disabled with `<DebugType>none</DebugType>` and `<DebugSymbols>false</DebugSymbols>` in `SmoothZoom.csproj` so no local paths are embedded in the compiled `.dll`.)*
